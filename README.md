@@ -1,101 +1,78 @@
 <!-- Copyright 2020-2025 <16205655+Ze4os@users.noreply.github.com>. All rights reserved. The license agreement is define in the LICENSE file in the root folder. -->
 
-# Tales of  Massive Door-Opening
+# Tales of Massive Door-Opening
 
 DM: Sebastian et al.
 
-**Inhaltsverzeichnis**
+## Inhaltsverzeichnis
 
-[**SESSION 1: Mines of Madness (2020-12-05)**](#session-1:-mines-of-madness-\(2020-12-05\))	**[5](#session-1:-mines-of-madness-\(2020-12-05\))**
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”)	[6](#fight!-”roll-initiative”)
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”-1)	[7](#fight!-”roll-initiative”-1)
-
-[**SESSION 2: Mines of Madness (2020-12-19)**](#session-2:-mines-of-madness-\(2020-12-19\))	**[11](#session-2:-mines-of-madness-\(2020-12-19\))**
-
-[FIGHT\! “roll initiative”](#fight!-“roll-initiative”)	[11](#fight!-“roll-initiative”)
-
-[FIGHT\! “roll initiative”](#fight!-“roll-initiative”-1)	[11](#fight!-“roll-initiative”-1)
-
-[\<intermission\>](#\<intermission\>)	[13](#\<intermission\>)
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”-2)	[15](#fight!-”roll-initiative”-2)
-
-[**SESSION 3: Mines of Madness  (2020-12-22)**](#session-3:-mines-of-madness-\(2020-12-22\))	**[19](#session-3:-mines-of-madness-\(2020-12-22\))**
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”-3)	[22](#fight!-”roll-initiative”-3)
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”-4)	[25](#fight!-”roll-initiative”-4)
-
-[**SESSION 4: The Wild Sheep Chase (2020-12-30)**](#session-4:-the-wild-sheep-chase-\(2020-12-30\))	**[26](#session-4:-the-wild-sheep-chase-\(2020-12-30\))**
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”-5)	[28](#fight!-”roll-initiative”-5)
-
-[FIGHT\! “roll initiative”](#fight!-“roll-initiative”-2)	[30](#fight!-“roll-initiative”-2)
-
-[**SESSION 5: Brocc of Madness (2021-01-22)**](#session-5:-brocc-of-madness-\(2021-01-22\))	**[32](#session-5:-brocc-of-madness-\(2021-01-22\))**
-
-[**SESSION 6: St. Valentine (2021-02-13)**](#session-6:-st.-valentine-\(2021-02-13\))	**[33](#session-6:-st.-valentine-\(2021-02-13\))**
-
-[FIGHT\! "roll initiative"](#fight!-"roll-initiative")	[33](#fight!-"roll-initiative")
-
-[FIGHT “roll initiative"](#fight-“roll-initiative")	[37](#fight-“roll-initiative")
-
-[**SESSION 7: St. Valetine (2021-02-27)**](#session-7:-st.-valetine-\(2021-02-27\))	**[40](#session-7:-st.-valetine-\(2021-02-27\))**
-
-[FIGHT\! "roll initiative"](#fight!-"roll-initiative"-1)	[40](#fight!-"roll-initiative"-1)
-
-[FIGHT\! "roll initiative"](#fight!-"roll-initiative"-2)	[41](#fight!-"roll-initiative"-2)
-
-[SHOPPING](#shopping)	[44](#shopping)
-
-[**SESSION 8: St. Valentine (2021-03-13)**](#session-8:-st.-valentine-\(2021-03-13\))	**[47](#session-8:-st.-valentine-\(2021-03-13\))**
-
-[FIGHT\! "roll initiative"](#fight!-"roll-initiative"-3)	[51](#fight!-"roll-initiative"-3)
-
-[FIGHT\! "roll initiative"](#fight!-"roll-initiative"-4)	[52](#fight!-"roll-initiative"-4)
-
-[FIGHT\! "roll initiative"](#fight!-"roll-initiative"-5)	[53](#fight!-"roll-initiative"-5)
-
-[**SESSION 9: St. Valentine (2021-03-27)**](#session-9:-st.-valentine-\(2021-03-27\))	**[55](#session-9:-st.-valentine-\(2021-03-27\))**
-
-[FIGHT\! “roll initiative”](#fight!-“roll-initiative”-3)	[55](#fight!-“roll-initiative”-3)
-
-[**SESSION 10: Verschwundene Stadt (2021-04-03 )**](#session-10:-verschwundene-stadt-\(2021-04-03-\))	**[62](#session-10:-verschwundene-stadt-\(2021-04-03-\))**
-
-[**SESSION 11: Verschwundene Stadt (2021-04-17)**](#session-11:-verschwundene-stadt-\(2021-04-17\))	**[63](#session-11:-verschwundene-stadt-\(2021-04-17\))**
-
-[FIGHT\! “roll initiative”](#fight!-“roll-initiative”-4)	[66](#fight!-“roll-initiative”-4)
-
-[**SESSION 12: Row Row Ruhle (2021-05-01)**](#session-12:-row-row-ruhle-\(2021-05-01\))	**[72](#session-12:-row-row-ruhle-\(2021-05-01\))**
-
-[FIGHT\! ”roll initiative”](#fight!-”roll-initiative”-6)	[80](#fight!-”roll-initiative”-6)
-
-[FIGHT\! “roll initiative”](#fight!-“roll-initiative”-5)	[81](#fight!-“roll-initiative”-5)
-
-[**SESSION 13: Row Row Ruhle (2021-05-15)**](#session-13:-row-row-ruhle-\(2021-05-15\))	**[82](#session-13:-row-row-ruhle-\(2021-05-15\))**
-
-[FIGHT\!  “Roll initiative”](#fight!-“roll-initiative”-6)	[84](#fight!-“roll-initiative”-6)
-
-[**SESSION 14: Goldenes Quenten (2021-05-29)**](#session-14:-goldenes-quenten-\(2021-05-29\))	**[91](#session-14:-goldenes-quenten-\(2021-05-29\))**
-
-[**SESSION 15: Missed Episode (2021-06-26)**](#session-15:-missed-episode-\(2021-06-26\))	**[98](#session-15:-missed-episode-\(2021-06-26\))**
-
-[**SESSION 16: Quenten Sewer Safari (2021-07-10)**](#session-16:-quenten-sewer-safari-\(2021-07-10\))	**[99](#session-16:-quenten-sewer-safari-\(2021-07-10\))**
-
-[FIGHT\!  “Roll initiative”](#fight!-“roll-initiative”-7)	[100](#fight!-“roll-initiative”-7)
-
-[FIGHT\!  “Roll initiative”](#fight!-“roll-initiative”-8)	[103](#fight!-“roll-initiative”-8)
-
-[**SESSION 17: Crawling in the Deep  (2021-09-04)**](#session-17:-crawling-in-the-deep-\(2021-09-04\))	**[108](#session-17:-crawling-in-the-deep-\(2021-09-04\))**
-
-[FIGHT\!  “Roll initiative”](#fight!-“roll-initiative”-9)	[109](#fight!-“roll-initiative”-9)
-
-[**SESSION 18: All Aboard the Fail Cart  (2021-10-02)**](#session-18:-all-aboard-the-fail-cart-\(2021-10-02\))	**[117](#session-18:-all-aboard-the-fail-cart-\(2021-10-02\))**
-
-[FIGHT\!  “Roll initiative”](#fight!-“roll-initiative”-10)	[124](#fight!-“roll-initiative”-10)
-
-[**SESSION 19: All Aboard the Fail Cart  (2021-10-23)**](#session-19:-all-aboard-the-fail-cart-\(2021-10-23\))	**[126](#session-19:-all-aboard-the-fail-cart-\(2021-10-23\))**
-
-[FIGHT\!  “Roll initiative”](#fight!-“roll-initiative”-11)	[132](#fight!-“roll-initiative”-11)
+1.  [Mines of Madness](./ch001.md)
+2.  [Mines of Madness](./ch002.md)
+3.  [Mines of Madness](./ch003.md)
+4.  [The Wild Sheep Chase](./ch004.md)
+5.  [Brocc of Madness](./ch005.md)
+6.  [St. Valentine](./ch006.md)
+7.  [St. Valetine](./ch007.md)
+8.  [St. Valentine](./ch008.md)
+9.  [St. Valentine](./ch009.md)
+10. [Verschwundene Stadt](./ch010.md)
+11. [Verschwundene Stadt](./ch011.md)
+12. [Row Row Ruhle](./ch012.md)
+12. [Row Row Ruhle](./ch013.md)
+14. [Goldenes Quenten](./ch014.md)
+15. [Missed Episode](./ch015.md)
+16. [Quenten Sewer Safari](./ch016.md)
+17. [Crawling in the Deep](./ch017.md)
+18. [All Aboard the Fail Cart](./ch018.md)
+19. [All Aboard the Fail Cart](./ch019.md)
+20. [All Aboard the Fail Cart](./ch020.md)
+21. [Loss](./ch021.md)
+22. [The Floor is Jelly](./ch022.md)
+23. [Krusty Krab Khaos](./ch023.md)
+24. [Krusty Krab Khaos](./ch024.md)
+25. [Dawn of the Undead](./ch025.md)
+26. [House of the Undead](./ch026.md)
+27. [Safe the Witch](./ch027.md)
+28. [Village Villains](./ch028.md)
+29. [Less Is More](./ch029.md)
+30. [Doing Our Time](./ch030.md)
+31. [Take to the Sky](./ch031.md)
+32. [Lebhafte Darstellung](./ch032.md)
+33. [Deus Ex Enigma](./ch033.md)
+34. [Belle of the Ball](./ch034.md)
+    - [Grave(yard) Mistake](./ch034_1.md)
+35. [Krypt Crawling](./ch035.md)
+36. [Rest and Recreation](./ch036.md)
+37. [Return to the Grave](./ch037.md)
+38. [A mid-summer night](./ch038.md)
+39. [Muscle to Brain](./ch039.md)
+40. [Diggy Hole](./ch040.md)
+41. [?](./ch041.md)
+42. [?](./ch042.md)
+43. [Reisen mit Stil](./ch043.md)
+44. [?](./ch044.md)
+45. [?](./ch045.md)
+46. [?](./ch046.md)
+47. [Meister im Kristall](./ch047.md)
+48. [Turbulentes Tanfal](./ch048.md)
+49. [Spurensuche](./ch049.md)
+50. [Knochenbrechen](./ch050.md)
+51. [Massive Seefahrt](./ch051.md)
+52. [Shell's Bells](./ch052.md)
+53. [?](./ch053.md)
+54. [?](./ch054.md)
+55. [?](./ch055.md)
+56. [Setzen. Sechs.](./ch056.md)
+57. [?](./ch057.md)
+58. [?](./ch058.md)
+59. [Back to the Mines](./ch059.md)
+60. [Unter dem Berg](./ch060.md)
+61. [Die Rote Klaue](./ch061.md)
+62. [Der Krosse Kobold](./ch062.md)
+63. [?](./ch063.md)
+64. [Goldene Finger](./ch064.md)
+65. [Hinab, Hinab](./ch065.md)
+66. [Fischige Angelegenheit](./ch066.md)
+67. [Erzrunen-Experimente](./ch067.md)
+68. [Erzrunen-Experimente](./ch068.md)
+69. [Auffrischungskurs Drachenzähmen](./ch069.md)
